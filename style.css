@@ -1,0 +1,200 @@
+/* --- Cài đặt cơ bản --- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #fff;
+    color: #333;
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+    transition: color 0.3s;
+}
+
+ul {
+    list-style: none;
+}
+
+/* Container để giới hạn chiều rộng trang */
+.container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* --- Định dạng Header và Logo --- */
+header {
+    background-color: #fff;
+    padding-top: 15px;
+}
+
+.logo-area {
+    padding: 10px 0;
+}
+
+.logo-img {
+    height: auto;
+    max-width: 180px;
+}
+
+/* --- Định dạng Menu --- */
+.main-nav {
+    background-color: #000;
+    color: #fff;
+    padding: 15px 0;
+    margin-bottom: 30px; /* Khoảng cách dưới menu */
+}
+
+.main-nav ul {
+    display: flex;
+    justify-content: space-around; /* Căn đều khoảng cách */
+    gap: 15px;
+}
+
+.main-nav li {
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+
+.main-nav a {
+    color: #fff;
+    padding: 5px 10px;
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+    color: #ccc;
+    background-color: #333; /* Hiệu ứng hover cho menu */
+    border-radius: 4px;
+}
+
+/* --- Định dạng phần Nội dung chính --- */
+main.content-area {
+    padding-bottom: 50px;
+}
+
+/* Sử dụng Flexbox để chia làm 2 cột */
+.flex-container {
+    display: flex;
+    gap: 30px;
+}
+
+/* Cột trái: Nổi bật lớn (70%) */
+.main-feature {
+    flex: 0 0 70%;
+}
+
+.feature-img-wrapper img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    display: block;
+}
+
+.main-feature h2 {
+    font-size: 19px;
+    margin-top: 15px;
+    font-weight: normal;
+    text-align: center;
+}
+
+/* Cột phải: Danh sách tin nhỏ (30%) */
+.side-news {
+    flex: 0 0 30%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.news-item {
+    border-bottom: 1px solid #eee;
+    padding-bottom: 10px;
+}
+
+.news-item-content img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+}
+
+.news-item-content h3 {
+    font-size: 14px;
+    margin-top: 8px;
+    font-weight: normal;
+    text-align: center;
+}
+
+/* --- Định dạng Footer --- */
+footer {
+    background-color: #f9f9f9;
+    color: #666;
+    padding: 20px 0;
+    text-align: center;
+    font-size: 14px;
+}
+
+/* --- Định dạng cho các trang con --- */
+.page-title {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #222;
+    font-weight: bold;
+}
+
+.page-intro {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #555;
+    padding-left: 20px;
+    border-left: 4px solid #f29f05; /* Đường kẻ trái màu cam */
+}
+
+/* Định dạng một món ăn cụ thể */
+.food-entry {
+    background-color: #fcfcfc;
+    border: 1px solid #f0f0f0;
+    padding: 20px;
+    margin-bottom: 30px;
+    border-radius: 8px;
+    display: flex;
+    gap: 20px;
+    align-items: flex-start;
+}
+
+.food-entry-img {
+    flex: 0 0 250px;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.food-entry-img img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.food-entry-text {
+    flex: 1;
+}
+
+.food-entry-text h3 {
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.food-entry-text p {
+    margin-bottom: 10px;
+}
+
+.read-more {
+    font-weight: bold;
+    color: #f29f05;
+}
